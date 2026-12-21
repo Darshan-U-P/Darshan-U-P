@@ -1,102 +1,185 @@
 <div align="center">
 
-# Hi, I'm Darshan U P 👋
+<img src="https://raw.githubusercontent.com/Darshan-U-P/My_Portfolio/main/public/portrait.png" width="210" alt="Darshan U P — portfolio portrait">
 
-### AI/ML Engineer · Software Developer · Systems Builder
+<br>
 
-<img src="assets/darshan-block.gif" width="160" alt="Darshan's portrait dissolving into and reassembling from digital blocks" />
+<a href="https://github.com/Darshan-U-P">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=2600&pause=900&color=00BFFF&center=true&vCenter=true&width=720&lines=Darshan+U+P;AI+%26+Machine+Learning+Engineer;Software+%26+Systems+Developer;Building+AI+from+the+ground+up" alt="Typing banner">
+</a>
 
-I build intelligent software, explore language-model architectures, and engineer applications that connect AI, software, and hardware.
+<br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-darshanup.online-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://darshanup.online)
-[![GitHub](https://img.shields.io/badge/GitHub-Darshan--U--P-181717?style=for-the-badge&logo=github)](https://github.com/Darshan-U-P)
+<a href="https://linkedin.com/in/darshan-u-p"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://darshanup.online"><img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="mailto:darshandileep4@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Darshan-U-P&style=flat&color=00bfff&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `~/` whoami
 
-- 🎓 Final-year B.Tech student in **Artificial Intelligence and Machine Learning** at Srinivas University, Mangaluru.
-- 🧠 Interested in **LLMs, SLMs, neural-network architectures, model optimization, and AI systems engineering**.
-- ⚙️ I work across **Python, C++, JavaScript/TypeScript, and Rust**, from model experimentation to application development.
-- 🔬 I enjoy researching, prototyping, benchmarking, and turning ideas into practical systems.
-- 🚀 Interested in efficient AI, high-performance computing, and hardware-software integration.
+```console
+$ cat about.txt
+```
 
-## 🧰 Technologies
+Hi, I'm **Darshan U P**, a final-year B.Tech student specializing in **Artificial Intelligence and Machine Learning** at **Srinivas University, Mangaluru**.
+
+I build practical systems at the intersection of **AI/ML, software engineering, high-performance computing, and hardware-software integration**.
+
+- 🧠 Exploring language models, neural-network architectures, and efficient inference.
+- ⚙️ Building with Python, C++, JavaScript/TypeScript, and Rust.
+- 🖥️ Interested in native systems, GPU acceleration, and developer tooling.
+- 🔬 I enjoy prototyping, benchmarking, debugging, and engineering ideas into working software.
+
+---
+
+<div align="center">
+
+## `~/` toolbox
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,rust,mysql&perline=8" alt="Programming languages">
 
-**AI / Machine Learning**
+<br><br>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+**AI / ML**
 
-**Development & Infrastructure**
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=8" alt="AI and machine learning tools">
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<br><br>
 
-## 🚀 Selected Projects
+**Web, Systems & Tools**
 
-| Project | What I'm building |
-|---|---|
-| [**QSim-AI**](https://github.com/Darshan-U-P/QSim-AI) | An AI-focused project exploring quantum-computing concepts and simulation. |
-| [**Brahma-MetaCore**](https://github.com/Darshan-U-P/Brahma-MetaCore) | Research and development around modular AI systems and model coordination. |
-| [**PBANN Text Summariser**](https://github.com/Darshan-U-P/PBANN-TextSummariser) | A text-summarisation project based on ParallelBrain ANN experimentation. |
-| [**QuickShare Cloud**](https://github.com/Darshan-U-P/QuickShare-Cloud) | A cloud-based file-sharing application. |
-| [**Lane Detection**](https://github.com/Darshan-U-P/Lane-Detection-deepLearning-model) | A deep-learning project for lane detection. |
-| [**Astra-Code**](https://github.com/Darshan-U-P/Astra-Code) | A software development and coding project. |
-
-Other areas I work on include **BhramaEngine** (native model inference), **NexCast** (cross-device mirroring and control), **Jeeva Traders** (full-stack e-commerce), and **Hotel Wi-Fi Gateway** (Linux networking and guest-session management).
-
-## 🔭 Current Areas of Exploration
-
-- Efficient training and inference for compact language models
-- Mixture-of-Experts and modular language-model architectures
-- High-performance C++ inference and GPU acceleration
-- Local AI assistants and AI-powered desktop tools
-- Real-time communication and hardware-software integration
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Darshan-U-P&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darshan-U-P&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=Darshan-U-P&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,electron,tauri,linux,git,github,vscode,docker&perline=10" alt="Development tools">
 
 </div>
-
-<sub>Statistics and language cards are generated by third-party services. Language percentages represent repository code, not overall proficiency.</sub>
-
-## 🤝 Connect
-
-- 🌐 **Portfolio:** [darshanup.online](https://darshanup.online)
-- 💻 **GitHub:** [@Darshan-U-P](https://github.com/Darshan-U-P)
 
 ---
 
 <div align="center">
 
-**Build · Experiment · Benchmark · Improve**
+## `~/` selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [BhramaEngine](https://github.com/Darshan-U-P/BhramaEngine)
+
+C++ model inference engine focused on GGUF loading, optimized CPU execution, KV caching, multithreading, and CPU/CUDA backends.
+
+</td>
+<td width="50%" valign="top">
+
+### [BSLM](https://github.com/Darshan-U-P/BSLM)
+
+Research into a coordinated architecture of specialized language models orchestrated by a central model.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [RADR](https://github.com/Darshan-U-P/RADR)
+
+Compression research and experimentation with alternative data representation approaches.
+
+</td>
+<td width="50%" valign="top">
+
+### [Brahma-MetaCore](https://github.com/Darshan-U-P/Brahma-MetaCore)
+
+Exploration of modular AI systems, neural-network analysis, and model coordination.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [QSim-AI](https://github.com/Darshan-U-P/QSim-AI)
+
+A from-scratch Python quantum-computing simulator for classical machines.
+
+</td>
+<td width="50%" valign="top">
+
+### [Hotel Wi-Fi Gateway](https://github.com/Darshan-U-P/hotel-wifi-gateway)
+
+Linux-based gateway with captive portal, guest sessions, monitoring, and network enforcement.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [QuickShare Cloud](https://github.com/Darshan-U-P/QuickShare-Cloud)
+
+Cloud file-sharing application for generating shareable links and transferring files.
+
+</td>
+<td width="50%" valign="top">
+
+### [NexCast](https://github.com/Darshan-U-P)
+
+Cross-device mirroring and control experiments using WebRTC, Electron, Python, and C++.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` GitHub activity
+
+<img src="https://github-readme-stats.vercel.app/api?username=Darshan-U-P&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" height="165" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darshan-U-P&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Top languages">
+
+<br><br>
+
+<img src="https://github-readme-streak-stats.demolab.com?user=Darshan-U-P&theme=tokyonight&hide_border=true" alt="Contribution streak">
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/Darshan-U-P/Darshan-U-P/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake">
+
+</div>
+
+---
+
+## `~/` currently exploring
+
+- Efficient training and inference for compact language models.
+- Mixture-of-Experts and modular language-model architectures.
+- High-performance C++ inference and GPU acceleration.
+- Local AI assistants and AI-powered desktop applications.
+- Real-time communication and hardware-software integration.
+
+---
+
+<div align="center">
+
+## `~/` connect
+
+**AI/ML · Systems Engineering · Language Models · Open Source**
+
+<br>
+
+<a href="https://linkedin.com/in/darshan-u-p"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://darshanup.online"><img src="https://img.shields.io/badge/Portfolio-Explore-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+
+<br><br>
+
+<sub>`while (alive) { learn(); build(); experiment(); improve(); }`</sub>
 
 </div>
