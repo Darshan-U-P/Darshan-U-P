@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Darshan-U-P/My_Portfolio/main/public/portrait.png" width="210" alt="Darshan U P — portfolio portrait">
+<img src="assets/darshan-dot-matrix.gif" width="260" alt="Darshan U P — animated dot-matrix portrait">
 
 <br>
 
