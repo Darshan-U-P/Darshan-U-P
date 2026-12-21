@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/darshan-dot-matrix.gif" width="260" alt="Darshan U P — animated dot-matrix portrait">
+<img src="https://raw.githubusercontent.com/Darshan-U-P/Darshan-U-P/main/assets/darshan-dot-matrix.gif" width="260" alt="Darshan U P — animated dot-matrix portrait">
 
 <br>
 
