@@ -4,6 +4,8 @@
 
 ### AI/ML Engineer · Software Developer · Systems Builder
 
+<img src="assets/darshan-block.gif" width="160" alt="Darshan's portrait dissolving into and reassembling from digital blocks" />
+
 I build intelligent software, explore language-model architectures, and engineer applications that connect AI, software, and hardware.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-darshanup.online-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://darshanup.online)
